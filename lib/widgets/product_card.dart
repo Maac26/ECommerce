@@ -22,7 +22,7 @@ class ProductCard extends ConsumerWidget {
         clipBehavior: Clip.antiAlias,
         elevation: 2,
         child: Column(
-          crossAxisAlignment: CrossAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Expanded(
               child: Stack(
@@ -49,7 +49,7 @@ class ProductCard extends ConsumerWidget {
             Padding(
               padding: const EdgeInsets.all(8.0),
               child: Column(
-                crossAxisAlignment: CrossAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
                     product.title,

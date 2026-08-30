@@ -15,7 +15,7 @@ class CatalogScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('VibeShop'),
+        title: const Text('Maac Shop'),
         actions: [
           IconButton(
             icon: const Icon(Icons.favorite_outline),

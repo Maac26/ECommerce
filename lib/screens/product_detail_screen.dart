@@ -19,7 +19,7 @@ class ProductDetailScreen extends ConsumerWidget {
             Padding(
               padding: const EdgeInsets.all(16.0),
               child: Column(
-                crossAxisAlignment: CrossAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(product.title, style: Theme.of(context).textTheme.headlineMedium),
                   const SizedBox(height: 8),

@@ -10,8 +10,8 @@ class UserProfile {
 
 final userProvider = Provider<UserProfile>((ref) {
   return UserProfile(
-    name: 'Ishimwe Developer',
-    email: 'ishimwe@vibeshop.dev',
+    name: 'Achille Developer',
+    email: '@maacshop.dev',
     avatarUrl: 'https://i.pravatar.cc/150?img=12',
   );
 });
